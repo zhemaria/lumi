@@ -609,6 +609,169 @@ window.LUMI = {
       grado: "2", materia: "ciencias", tipo: "juego",
       es: { titulo: "Aventura en el ecosistema", url: P + "ecosystem-adventure/?lang=es" },
       en: { titulo: "Ecosystem Adventure", url: P + "ecosystem-adventure/" }
+    },
+
+    /* ---------------- JUEGOS DE LUMI (prekínder a 8.º): rana, Enciende a Lumi y Palabras revueltas ----------------
+       Un mismo juego para todos los grados (?grado=); hasta 4.º en español con ?lang=es, desde 5.º en inglés con ?ayuda=es */
+    {
+      grado: "prek", materia: "matematicas", tipo: "juego",
+      es: { titulo: "El salto de la rana", url: P + "juegos-lumi/rana.html?grado=prek&lang=es" },
+      en: { titulo: "Frog Jump",           url: P + "juegos-lumi/rana.html?grado=prek" }
+    },
+    {
+      grado: "prek", materia: "lectura", tipo: "juego",
+      es: { titulo: "Juegos de palabras · prekínder", url: P + "juegos-lumi/?grado=prek&lang=es" },
+      en: { titulo: "Word games · Pre-K",          url: P + "juegos-lumi/?grado=prek" },
+      lecciones: [
+        { es: "Enciende a Lumi", en: "Light Up Lumi",
+          es_url: P + "juegos-lumi/enciende.html?grado=prek&lang=es", en_url: P + "juegos-lumi/enciende.html?grado=prek" },
+        { es: "Palabras revueltas", en: "Mixed-Up Words",
+          es_url: P + "juegos-lumi/revueltas.html?grado=prek&lang=es", en_url: P + "juegos-lumi/revueltas.html?grado=prek" }
+      ]
+    },
+    {
+      grado: "k", materia: "matematicas", tipo: "juego",
+      es: { titulo: "El salto de la rana", url: P + "juegos-lumi/rana.html?grado=k&lang=es" },
+      en: { titulo: "Frog Jump",           url: P + "juegos-lumi/rana.html?grado=k" }
+    },
+    {
+      grado: "k", materia: "lectura", tipo: "juego",
+      es: { titulo: "Juegos de palabras · kínder", url: P + "juegos-lumi/?grado=k&lang=es" },
+      en: { titulo: "Word games · Kindergarten",          url: P + "juegos-lumi/?grado=k" },
+      lecciones: [
+        { es: "Enciende a Lumi", en: "Light Up Lumi",
+          es_url: P + "juegos-lumi/enciende.html?grado=k&lang=es", en_url: P + "juegos-lumi/enciende.html?grado=k" },
+        { es: "Palabras revueltas", en: "Mixed-Up Words",
+          es_url: P + "juegos-lumi/revueltas.html?grado=k&lang=es", en_url: P + "juegos-lumi/revueltas.html?grado=k" }
+      ]
+    },
+    {
+      grado: "1", materia: "matematicas", tipo: "juego",
+      es: { titulo: "El salto de la rana", url: P + "juegos-lumi/rana.html?grado=1&lang=es" },
+      en: { titulo: "Frog Jump",           url: P + "juegos-lumi/rana.html?grado=1" }
+    },
+    {
+      grado: "1", materia: "lectura", tipo: "juego",
+      es: { titulo: "Juegos de palabras · 1.er grado", url: P + "juegos-lumi/?grado=1&lang=es" },
+      en: { titulo: "Word games · Grade 1",          url: P + "juegos-lumi/?grado=1" },
+      lecciones: [
+        { es: "Enciende a Lumi", en: "Light Up Lumi",
+          es_url: P + "juegos-lumi/enciende.html?grado=1&lang=es", en_url: P + "juegos-lumi/enciende.html?grado=1" },
+        { es: "Palabras revueltas", en: "Mixed-Up Words",
+          es_url: P + "juegos-lumi/revueltas.html?grado=1&lang=es", en_url: P + "juegos-lumi/revueltas.html?grado=1" }
+      ]
+    },
+    {
+      grado: "2", materia: "matematicas", tipo: "juego",
+      es: { titulo: "El salto de la rana", url: P + "juegos-lumi/rana.html?grado=2&lang=es" },
+      en: { titulo: "Frog Jump",           url: P + "juegos-lumi/rana.html?grado=2" }
+    },
+    {
+      grado: "2", materia: "lectura", tipo: "juego",
+      es: { titulo: "Juegos de palabras · 2.º grado", url: P + "juegos-lumi/?grado=2&lang=es" },
+      en: { titulo: "Word games · Grade 2",          url: P + "juegos-lumi/?grado=2" },
+      lecciones: [
+        { es: "Enciende a Lumi", en: "Light Up Lumi",
+          es_url: P + "juegos-lumi/enciende.html?grado=2&lang=es", en_url: P + "juegos-lumi/enciende.html?grado=2" },
+        { es: "Palabras revueltas", en: "Mixed-Up Words",
+          es_url: P + "juegos-lumi/revueltas.html?grado=2&lang=es", en_url: P + "juegos-lumi/revueltas.html?grado=2" }
+      ]
+    },
+    {
+      grado: "3", materia: "matematicas", tipo: "juego",
+      es: { titulo: "El salto de la rana", url: P + "juegos-lumi/rana.html?grado=3&lang=es" },
+      en: { titulo: "Frog Jump",           url: P + "juegos-lumi/rana.html?grado=3" }
+    },
+    {
+      grado: "3", materia: "lectura", tipo: "juego",
+      es: { titulo: "Juegos de palabras · 3.er grado", url: P + "juegos-lumi/?grado=3&lang=es" },
+      en: { titulo: "Word games · Grade 3",          url: P + "juegos-lumi/?grado=3" },
+      lecciones: [
+        { es: "Enciende a Lumi", en: "Light Up Lumi",
+          es_url: P + "juegos-lumi/enciende.html?grado=3&lang=es", en_url: P + "juegos-lumi/enciende.html?grado=3" },
+        { es: "Palabras revueltas", en: "Mixed-Up Words",
+          es_url: P + "juegos-lumi/revueltas.html?grado=3&lang=es", en_url: P + "juegos-lumi/revueltas.html?grado=3" }
+      ]
+    },
+    {
+      grado: "4", materia: "matematicas", tipo: "juego",
+      es: { titulo: "El salto de la rana", url: P + "juegos-lumi/rana.html?grado=4&lang=es" },
+      en: { titulo: "Frog Jump",           url: P + "juegos-lumi/rana.html?grado=4" }
+    },
+    {
+      grado: "4", materia: "lectura", tipo: "juego",
+      es: { titulo: "Juegos de palabras · 4.º grado", url: P + "juegos-lumi/?grado=4&lang=es" },
+      en: { titulo: "Word games · Grade 4",          url: P + "juegos-lumi/?grado=4" },
+      lecciones: [
+        { es: "Enciende a Lumi", en: "Light Up Lumi",
+          es_url: P + "juegos-lumi/enciende.html?grado=4&lang=es", en_url: P + "juegos-lumi/enciende.html?grado=4" },
+        { es: "Palabras revueltas", en: "Mixed-Up Words",
+          es_url: P + "juegos-lumi/revueltas.html?grado=4&lang=es", en_url: P + "juegos-lumi/revueltas.html?grado=4" }
+      ]
+    },
+    {
+      grado: "5", materia: "matematicas", tipo: "juego",
+      es: { titulo: "El salto de la rana", url: P + "juegos-lumi/rana.html?grado=5&ayuda=es" },
+      en: { titulo: "Frog Jump",           url: P + "juegos-lumi/rana.html?grado=5" }
+    },
+    {
+      grado: "5", materia: "lectura", tipo: "juego",
+      es: { titulo: "Juegos de palabras · 5.º grado", url: P + "juegos-lumi/?grado=5&ayuda=es" },
+      en: { titulo: "Word games · Grade 5",          url: P + "juegos-lumi/?grado=5" },
+      lecciones: [
+        { es: "Enciende a Lumi", en: "Light Up Lumi",
+          es_url: P + "juegos-lumi/enciende.html?grado=5&ayuda=es", en_url: P + "juegos-lumi/enciende.html?grado=5" },
+        { es: "Palabras revueltas", en: "Mixed-Up Words",
+          es_url: P + "juegos-lumi/revueltas.html?grado=5&ayuda=es", en_url: P + "juegos-lumi/revueltas.html?grado=5" }
+      ]
+    },
+    {
+      grado: "6", materia: "matematicas", tipo: "juego",
+      es: { titulo: "El salto de la rana", url: P + "juegos-lumi/rana.html?grado=6&ayuda=es" },
+      en: { titulo: "Frog Jump",           url: P + "juegos-lumi/rana.html?grado=6" }
+    },
+    {
+      grado: "6", materia: "lectura", tipo: "juego",
+      es: { titulo: "Juegos de palabras · 6.º grado", url: P + "juegos-lumi/?grado=6&ayuda=es" },
+      en: { titulo: "Word games · Grade 6",          url: P + "juegos-lumi/?grado=6" },
+      lecciones: [
+        { es: "Enciende a Lumi", en: "Light Up Lumi",
+          es_url: P + "juegos-lumi/enciende.html?grado=6&ayuda=es", en_url: P + "juegos-lumi/enciende.html?grado=6" },
+        { es: "Palabras revueltas", en: "Mixed-Up Words",
+          es_url: P + "juegos-lumi/revueltas.html?grado=6&ayuda=es", en_url: P + "juegos-lumi/revueltas.html?grado=6" }
+      ]
+    },
+    {
+      grado: "7", materia: "matematicas", tipo: "juego",
+      es: { titulo: "El salto de la rana", url: P + "juegos-lumi/rana.html?grado=7&ayuda=es" },
+      en: { titulo: "Frog Jump",           url: P + "juegos-lumi/rana.html?grado=7" }
+    },
+    {
+      grado: "7", materia: "lectura", tipo: "juego",
+      es: { titulo: "Juegos de palabras · 7.º grado", url: P + "juegos-lumi/?grado=7&ayuda=es" },
+      en: { titulo: "Word games · Grade 7",          url: P + "juegos-lumi/?grado=7" },
+      lecciones: [
+        { es: "Enciende a Lumi", en: "Light Up Lumi",
+          es_url: P + "juegos-lumi/enciende.html?grado=7&ayuda=es", en_url: P + "juegos-lumi/enciende.html?grado=7" },
+        { es: "Palabras revueltas", en: "Mixed-Up Words",
+          es_url: P + "juegos-lumi/revueltas.html?grado=7&ayuda=es", en_url: P + "juegos-lumi/revueltas.html?grado=7" }
+      ]
+    },
+    {
+      grado: "8", materia: "matematicas", tipo: "juego",
+      es: { titulo: "El salto de la rana", url: P + "juegos-lumi/rana.html?grado=8&ayuda=es" },
+      en: { titulo: "Frog Jump",           url: P + "juegos-lumi/rana.html?grado=8" }
+    },
+    {
+      grado: "8", materia: "lectura", tipo: "juego",
+      es: { titulo: "Juegos de palabras · 8.º grado", url: P + "juegos-lumi/?grado=8&ayuda=es" },
+      en: { titulo: "Word games · Grade 8",          url: P + "juegos-lumi/?grado=8" },
+      lecciones: [
+        { es: "Enciende a Lumi", en: "Light Up Lumi",
+          es_url: P + "juegos-lumi/enciende.html?grado=8&ayuda=es", en_url: P + "juegos-lumi/enciende.html?grado=8" },
+        { es: "Palabras revueltas", en: "Mixed-Up Words",
+          es_url: P + "juegos-lumi/revueltas.html?grado=8&ayuda=es", en_url: P + "juegos-lumi/revueltas.html?grado=8" }
+      ]
     }
   ]
 };

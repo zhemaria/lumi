@@ -227,6 +227,8 @@ details.acordeon[open] .acordeon-flecha::before{transform:translateY(3px) rotate
 .nivel div{background:var(--cie);border-radius:12px;padding:.4rem .7rem}
 .nivel dt{font-weight:700}
 .nivel dd{margin:0}
+.ver-video{align-self:flex-start;display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:0 1rem;border-radius:999px;background:var(--pet);color:#fff;font-weight:700;text-decoration:none}
+.ver-video:hover{background:var(--tur)}
 .cuento-lumi.pronto{border-style:dashed}
 .momentos{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1rem}
 .momentos > div{background:var(--cie);border-radius:16px;padding:1rem 1.1rem}

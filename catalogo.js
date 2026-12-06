@@ -74,6 +74,7 @@ window.LUMI = {
       en: { titulo: "The Magical Forest", desc: "A play by Vicente Cañón Verdasco, shared with his permission. Three villages lose their joy, friendship and generosity to a curse, and win them back by dancing together. With parts for every grade, Pre-K to 6th, and a song." } },
     { id: "fenix-lago", estado: "lista", img: "fenix-miniatura.jpg", cartel: "obra-fenix-lago-cartel",
       es_url: "obra-fenix-lago-es.html", en_url: "obra-fenix-lago-en.html", guia: "obra-fenix-lago-produccion-es.html", historia: "obra-fenix-lago-historia-es.html", guia_en: "obra-fenix-lago-produccion-en.html", historia_en: "obra-fenix-lago-historia-en.html",
+      video: "https://youtu.be/dFCsfrRAxNY",  /* video_en: cuando esté el video en inglés */
       es: { titulo: "El Fénix sobre el Lago", desc: "Obra de José M. Fernández. El Gran Incendio de Chicago de 1871 y cómo la ciudad renació de sus cenizas, con la valentía de sus vecinos. Con papeles para todos los grados, de prekínder a 6.º, y canciones." },
       en: { titulo: "The Phoenix on the Lake", desc: "A play by José M. Fernández. The Great Chicago Fire of 1871 and how the city rose from its ashes, thanks to the courage of its people. With parts for every grade, Pre-K to 6th, and songs." } },
     { id: "inoka", estado: "lista", img: "inoka-miniatura.jpg", cartel: "obra-inoka-cartel",

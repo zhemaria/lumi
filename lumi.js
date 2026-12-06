@@ -43,6 +43,7 @@
       cifras: ["actividades", "grados con material", "materias"],
       teatro: { cartel: "Ver el cartel de la obra: ", pronto: "En preparación", listo: "Lista", idiomas: "En español y en inglés",
                 guionEs: "Guion en español", guionEn: "Guion en inglés", guia: "Guía de producción", historia: "Guía histórica para el docente", soloEs: "",
+                video: "Ver la simulación en video", videoSr: " (YouTube, se abre en una pestaña nueva)", videoSrEs: " (YouTube, se abre en una pestaña nueva)",
                 traera: "Lo que traerá: guion, tarjetas de personajes, vestuario, escenarios y guía para el docente." }
     },
     en: {
@@ -70,6 +71,7 @@
       cifras: ["activities", "grades with materials", "subjects"],
       teatro: { cartel: "See the poster for the play: ", pronto: "In preparation", listo: "Ready", idiomas: "In English and Spanish",
                 guionEs: "Script in Spanish", guionEn: "Script in English", guia: "Production guide", historia: "Historical guide for teachers", soloEs: " (in Spanish)",
+                video: "Watch the video simulation", videoSr: " (YouTube; opens in a new tab)", videoSrEs: " (YouTube, narrated in Spanish; opens in a new tab)",
                 traera: "Coming: script, character cards, costumes, sets and a teacher guide." }
     }
   }[L];
@@ -378,6 +380,12 @@
           enl.push('<li><a href="' + esc(url) + '"' + (soloEs ? ' lang="es"' : "") + ">" + esc(t[k[0]] + (soloEs ? t.soloEs : "")) + "</a></li>");
         });
         html += "<ul>" + enl.join("") + "</ul>";
+        var vid = (L === "en" && o.video_en) ? o.video_en : o.video;
+        if (vid) {
+          var vidEs = L === "en" && !o.video_en;
+          html += '<a class="btn-video" href="' + esc(vid) + '" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">▶️ </span>' +
+                  esc(t.video) + '<span class="sr">' + esc(vidEs ? t.videoSrEs : t.videoSr) + "</span></a>";
+        }
       } else {
         html += '<p class="nota-obra">' + esc(t.traera) + "</p>";
       }

@@ -74,11 +74,12 @@ window.LUMI = {
       en: { titulo: "The Magical Forest", desc: "A play by Vicente Cañón Verdasco, shared with his permission. Three villages lose their joy, friendship and generosity to a curse, and win them back by dancing together. With parts for every grade, Pre-K to 6th, and a song." } },
     { id: "fenix-lago", estado: "lista", img: "fenix-miniatura.jpg", cartel: "obra-fenix-lago-cartel",
       es_url: "obra-fenix-lago-es.html", en_url: "obra-fenix-lago-en.html", guia: "obra-fenix-lago-produccion-es.html", historia: "obra-fenix-lago-historia-es.html", guia_en: "obra-fenix-lago-produccion-en.html", historia_en: "obra-fenix-lago-historia-en.html",
-      video: "https://youtu.be/dFCsfrRAxNY",  /* video_en: cuando esté el video en inglés */
+      video: "https://youtu.be/dFCsfrRAxNY", video_en: "https://youtu.be/QxPhj829mBE",
       es: { titulo: "El Fénix sobre el Lago", desc: "Obra de José M. Fernández. El Gran Incendio de Chicago de 1871 y cómo la ciudad renació de sus cenizas, con la valentía de sus vecinos. Con papeles para todos los grados, de prekínder a 6.º, y canciones." },
       en: { titulo: "The Phoenix on the Lake", desc: "A play by José M. Fernández. The Great Chicago Fire of 1871 and how the city rose from its ashes, thanks to the courage of its people. With parts for every grade, Pre-K to 6th, and songs." } },
     { id: "inoka", estado: "lista", img: "inoka-miniatura.jpg", cartel: "obra-inoka-cartel",
       es_url: "obra-inoka-es.html", en_url: "obra-inoka-en.html", guia: "obra-inoka-produccion-es.html", guia_en: "obra-inoka-produccion-en.html", historia: "obra-inoka-historia-es.html", historia_en: "obra-inoka-historia-en.html",
+      video: "https://youtu.be/hiPgxCnPeyM", video_en: "https://youtu.be/mEsUkHF8EXw",
       es: { titulo: "Inoka: El aliento de la pradera y la gente de Illinois", desc: "Obra de José M. Fernández. Los Inoka, pueblo de las praderas y los ríos de Illinois, y sus descendientes de hoy, la tribu Peoria de Oklahoma. Con papeles para todos los grados, de prekínder a 6.º, y dos canciones." },
       en: { titulo: "Inoka: The Breath of the Prairie and the People of Illinois", desc: "A play by José M. Fernández. The Inoka, people of the prairies and rivers of Illinois, and their descendants today, the Peoria Tribe of Oklahoma. With parts for every grade, Pre-K to 6th, and two songs." } }
   ],

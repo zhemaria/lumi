@@ -72,7 +72,7 @@ YT = {
 # Fénix: el video en inglés se cortó en YouTube (frase del documental, 1:08.6–1:14.2)
 FENIX_EN_CORTE = (68.6, 74.2)
 # Video en español: si se corta la frase «Comenta FENIX» (1:18.7–1:25.6), poner aquí (78.7, 85.6)
-FENIX_ES_CORTE = None
+FENIX_ES_CORTE = (78.7, 85.6)
 
 def ajustar(t, corte):
     if corte and t >= corte[1]:

@@ -1,0 +1,340 @@
+<!doctype html>
+<!-- “Inoka: The Breath of the Prairie and the People of Illinois” · A play by José M. Fernández · Lumi · CC BY-NC-SA 4.0 · generado con herramientas/gen_escenas_video.py -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inoka · Scenes from the video · Lumi</title>
+<meta name="description" content="Every scene of the video simulation, one by one. Each picture takes you to the exact moment in the video. For rehearsals, print the scene sheet or save it as a PDF.">
+<meta name="author" content="José M. Fernández">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+<link rel="alternate" hreflang="es" href="obra-inoka-escenas-es.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="lumi.css?v=17">
+<style>
+.obra-cab{background:var(--cie);padding:1.4rem 0}
+.obra-cab h1{font-size:clamp(1.8rem,4.5vw,2.5rem)}
+.obra-cab .autor{margin:.3rem 0 0;font-weight:700;font-size:1.15rem}
+.herr{display:flex;gap:.5rem;flex-wrap:wrap;margin:1rem 0 0}
+.herr button,.herr a{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border-radius:999px;border:2px solid var(--pet);background:#fff;color:var(--pet);font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.herr a.destacado{background:var(--pet);color:#fff;font-size:1.1rem;padding:0 1.4rem;box-shadow:0 3px 10px rgba(25,79,90,.3)}
+.herr a.destacado:hover{filter:brightness(1.15)}
+.herr button:hover,.herr a:not(.destacado):hover{background:var(--cie)}
+main .seccion{scroll-margin-top:120px}
+.carrusel{border:2px solid var(--borde);border-radius:18px;padding:1rem;background:#fff}
+.carrusel:focus-within{box-shadow:0 0 0 3px var(--ama)}
+.car-foto{display:block;position:relative;border-radius:14px;overflow:hidden;background:#000}
+.car-foto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.car-foto .play{position:absolute;right:.8rem;bottom:.8rem;background:rgba(0,0,0,.7);color:#fff;border-radius:999px;padding:.35rem .9rem;font-weight:700;font-size:.95rem}
+.car-info{margin:.8rem 0 .2rem}
+.car-cont{display:inline-block;font-size:.9rem;font-weight:700;background:var(--cie);border-radius:999px;padding:.1rem .7rem}
+.car-info h3{font-size:1.35rem;margin:.4rem 0 .2rem}
+.car-info p{margin:.2rem 0}
+.car-botones{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin:.8rem 0 0}
+.car-botones button,.car-botones a{display:inline-flex;align-items:center;min-height:48px;padding:0 1.1rem;border-radius:999px;border:2px solid var(--pet);background:#fff;color:var(--pet);font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.car-botones a.ver{background:var(--pet);color:#fff}
+.car-botones button:hover{background:var(--cie)}
+.car-botones button:disabled{opacity:.4;cursor:default}
+.car-ayuda{font-size:.92rem;margin:.5rem 0 0;color:#2d5f69}
+.minis{display:flex;gap:.5rem;overflow-x:auto;list-style:none;padding:.3rem .1rem .6rem;margin:.9rem 0 0}
+.minis li{flex:0 0 auto}
+.minis button{display:block;padding:0;border:3px solid transparent;border-radius:10px;background:none;cursor:pointer;width:118px}
+.minis button img{display:block;width:100%;height:auto;border-radius:7px}
+.minis button span{display:block;font-size:.8rem;font-weight:700;color:var(--pet)}
+.minis button[aria-current="true"]{border-color:var(--ama)}
+.escenas{list-style:none;padding:0;margin:0;counter-reset:none}
+.escena{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:1rem 1.2rem;border:2px solid var(--borde);border-radius:16px;padding:1rem;margin:0 0 1rem;background:#fff;scroll-margin-top:120px}
+.escena img{display:block;width:100%;height:auto;border-radius:10px}
+.escena h3{font-size:1.2rem;margin:0 0 .3rem}
+.escena p{margin:.3rem 0}
+.escena .t{font-size:.9rem}
+.escena .narr{line-height:1.55}
+.nota{background:#FFF6DF;border-left:6px solid var(--ama);border-radius:10px;padding:.7rem 1rem;margin:1rem 0}
+@media (max-width:700px){.escena{grid-template-columns:1fr}}
+@media print{.cabecera,.anclas,.herr,.solo-pantalla,.arriba,.saltar{display:none!important}
+ body{font-size:11.5pt}.escena{break-inside:avoid;grid-template-columns:7cm minmax(0,1fr);padding:.5rem;border-width:1px;margin:0 0 .5rem}
+ .escena .t a{color:inherit;text-decoration:none}.obra-cab{padding:.3rem 0;background:none}}
+</style>
+</head>
+<body>
+<a class="saltar" href="#contenido">Skip to content</a>
+<header class="cabecera">
+ <div class="envoltura">
+  <a class="marca" href="index.html"><img src="lumi-logo-horizontal.svg" alt="Lumi — home page" width="560" height="240"></a>
+  <nav aria-label="Main menu" class="menu">
+   <a href="index.html">Home</a>
+   <a href="grados.html">By grade</a>
+   <a href="materias.html">By subject</a>
+   <a href="teatro.html" aria-current="page">Theater</a>
+   <a href="cuentos.html">Stories</a>
+  </nav>
+  <div class="idioma" role="group" aria-label="Language"><span aria-current="true">English</span><a href="obra-inoka-escenas-es.html" lang="es" hreflang="es">Español</a></div>
+ </div>
+</header>
+
+<section class="obra-cab" aria-labelledby="titulo">
+ <div class="envoltura">
+  <p style="margin:0" class="solo-pantalla"><a href="obra-inoka-en.html">← The play</a></p>
+  <h1 id="titulo">Inoka · Scenes from the video</h1>
+  <p class="autor">A play by José M. Fernández</p>
+  <p style="margin:.3rem 0 0">Every scene of the video simulation, one by one. Each picture takes you to the exact moment in the video. For rehearsals, print the scene sheet or save it as a PDF.</p>
+  <div class="herr solo-pantalla"><a class="destacado" href="https://youtu.be/mEsUkHF8EXw" target="_blank" rel="noopener">▶️ Watch the full video<span class="sr"> (YouTube; opens in a new tab)</span></a><button type="button" onclick="window.print()">🖨️ Print or save as PDF</button><a href="obra-inoka-produccion-en.html">🎬 Production guide</a></div>
+ </div>
+</section>
+
+<main id="contenido" tabindex="-1"><div class="envoltura">
+ <nav aria-label="Parts of this page" class="solo-pantalla"><ul class="anclas">
+  <li><a href="#carrusel">Browse the scenes</a></li>
+  <li><a href="#escenas">Scene sheet for rehearsals</a></li>
+ </ul></nav>
+
+ <section class="seccion solo-pantalla" id="carrusel" aria-labelledby="t-car">
+  <h2 id="t-car">Browse the scenes</h2>
+  <div class="carrusel" id="carrusel-caja" role="region" aria-roledescription="carousel" aria-labelledby="t-car">
+   <a class="car-foto" href="https://youtu.be/mEsUkHF8EXw?t=94" target="_blank" rel="noopener"><img src="inoka-escena-01.jpg" alt="Before the show. The audience; the curtain is closed." width="960" height="540"><span class="play" aria-hidden="true">▶ 1:34</span><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div class="car-info"><span class="car-cont">Scene 1 of 19</span><h3>Before the show</h3><p class="car-quien">On stage: The audience; the curtain is closed.</p></div>
+   <div class="car-botones">
+    <button type="button" class="ant" aria-label="Previous scene">◀ Previous</button>
+    <button type="button" class="sig" aria-label="Next scene">Next ▶</button>
+    <a class="ver" href="https://youtu.be/mEsUkHF8EXw?t=94" target="_blank" rel="noopener">▶️ Watch this scene in the video (1:34)</a>
+   </div>
+   <p class="car-ayuda">Use the buttons or the ← → arrow keys.</p>
+   <p class="sr" aria-live="polite" id="car-vivo"></p>
+   <ul class="minis" aria-label="All scenes">
+    <li><button type="button" aria-label="Go to scene 1: Before the show"><img src="inoka-escena-01.jpg" alt="" width="960" height="540" loading="lazy"><span>1</span></button></li>
+    <li><button type="button" aria-label="Go to scene 2: Act I · Nature enters"><img src="inoka-escena-02.jpg" alt="" width="960" height="540" loading="lazy"><span>2</span></button></li>
+    <li><button type="button" aria-label="Go to scene 3: Act I · The narrators speak"><img src="inoka-escena-03.jpg" alt="" width="960" height="540" loading="lazy"><span>3</span></button></li>
+    <li><button type="button" aria-label="Go to scene 4: Act II · The longhouse"><img src="inoka-escena-04.jpg" alt="" width="960" height="540" loading="lazy"><span>4</span></button></li>
+    <li><button type="button" aria-label="Go to scene 5: Act II · The Three Sisters"><img src="inoka-escena-05.jpg" alt="" width="960" height="540" loading="lazy"><span>5</span></button></li>
+    <li><button type="button" aria-label="Go to scene 6: Act II · The Farmer and the Weaver"><img src="inoka-escena-06.jpg" alt="" width="960" height="540" loading="lazy"><span>6</span></button></li>
+    <li><button type="button" aria-label="Go to scene 7: Act II · The song “Root to Root”"><img src="inoka-escena-07.jpg" alt="" width="960" height="540" loading="lazy"><span>7</span></button></li>
+    <li><button type="button" aria-label="Go to scene 8: Set change"><img src="inoka-escena-08.jpg" alt="" width="960" height="540" loading="lazy"><span>8</span></button></li>
+    <li><button type="button" aria-label="Go to scene 9: Act III · The river"><img src="inoka-escena-09.jpg" alt="" width="960" height="540" loading="lazy"><span>9</span></button></li>
+    <li><button type="button" aria-label="Go to scene 10: Act III · The canoes"><img src="inoka-escena-10.jpg" alt="" width="960" height="540" loading="lazy"><span>10</span></button></li>
+    <li><button type="button" aria-label="Go to scene 11: Act III · The trade"><img src="inoka-escena-11.jpg" alt="" width="960" height="540" loading="lazy"><span>11</span></button></li>
+    <li><button type="button" aria-label="Go to scene 12: Act III · The Messenger"><img src="inoka-escena-12.jpg" alt="" width="960" height="540" loading="lazy"><span>12</span></button></li>
+    <li><button type="button" aria-label="Go to scene 13: Act IV · The council circle"><img src="inoka-escena-13.jpg" alt="" width="960" height="540" loading="lazy"><span>13</span></button></li>
+    <li><button type="button" aria-label="Go to scene 14: Act IV · The leaders speak"><img src="inoka-escena-14.jpg" alt="" width="960" height="540" loading="lazy"><span>14</span></button></li>
+    <li><button type="button" aria-label="Go to scene 15: Act IV · The French arrive"><img src="inoka-escena-15.jpg" alt="" width="960" height="540" loading="lazy"><span>15</span></button></li>
+    <li><button type="button" aria-label="Go to scene 16: Act V · The whole cast"><img src="inoka-escena-16.jpg" alt="" width="960" height="540" loading="lazy"><span>16</span></button></li>
+    <li><button type="button" aria-label="Go to scene 17: Act V · Today&#x27;s students speak"><img src="inoka-escena-17.jpg" alt="" width="960" height="540" loading="lazy"><span>17</span></button></li>
+    <li><button type="button" aria-label="Go to scene 18: Act V · Final chorus and “Legacy of the Prairie”"><img src="inoka-escena-18.jpg" alt="" width="960" height="540" loading="lazy"><span>18</span></button></li>
+    <li><button type="button" aria-label="Go to scene 19: Curtain call"><img src="inoka-escena-19.jpg" alt="" width="960" height="540" loading="lazy"><span>19</span></button></li>
+   </ul>
+  </div>
+  <p class="nota">The pictures come from the AI-made simulation: they show the idea of the staging, not exactly how it must look at your school.</p>
+  <p class="arriba"><a href="#contenido">↑ Back to top</a></p>
+ </section>
+
+ <section class="seccion" id="escenas" aria-labelledby="t-esc">
+  <h2 id="t-esc">Scene sheet for rehearsals</h2>
+  <p>Each scene with its picture, who is on stage, and what the video narration explains.</p>
+  <ol class="escenas">
+  <li class="escena" id="escena-1">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=94" target="_blank" rel="noopener"><img src="inoka-escena-01.jpg" alt="Before the show. The audience; the curtain is closed." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>1. Before the show</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=94" target="_blank" rel="noopener">▶️ 1:34<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> The audience; the curtain is closed.</p>
+    <p class="narr"><strong>Narration:</strong> What you are about to see is not the complete play. It is a simulation of Inoka, the breath of the prairie and the Illinois people, so that directors and students can see how each scene is staged. It is a play about a people who are still alive, the Peoria Tribe of Oklahoma. That is why, as you will see, no child is wearing a costume. Each character is recognized by what they do and what they carry in their hands. We are looking at the stage as the audience will see it. When we say left or right, it is your left and your right.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-2">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=132" target="_blank" rel="noopener"><img src="inoka-escena-02.jpg" alt="Act I · Nature enters. Nature (Pre-K and kindergarten): wind, flowers, birds and bison; musicians (1st and 2nd); guides (5th)." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>2. Act I · Nature enters</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=132" target="_blank" rel="noopener">▶️ 2:12<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> Nature (Pre-K and kindergarten): wind, flowers, birds and bison; musicians (1st and 2nd); guides (5th).</p>
+    <p class="narr"><strong>Narration:</strong> Act one, the heartbeat of the prairie. The curtain rises in dim light. A slow and steady hand drum is heard, like a heartbeat, not the tom-tom from the movies. On both sides of the front, the first and second-grade musicians play rainsticks and seed rattles. With the drum, the pre-K and kindergarten children enter slowly. They are the nature of Illinois, the wind with its ribbons, the prairie flowers, the birds with their felt wings, and the bison with two little horns on a headband. They don&#x27;t say anything; they express themselves with their bodies. As they enter, the light rises little by little, like a sunrise. It is best for them to enter in small groups, with their fifth-grade guides in the wings.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-3">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=181" target="_blank" rel="noopener"><img src="inoka-escena-03.jpg" alt="Act I · The narrators speak. Narrators (6th); nature, frozen in a semicircle." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>3. Act I · The narrators speak</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=181" target="_blank" rel="noopener">▶️ 3:01<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> Narrators (6th); nature, frozen in a semicircle.</p>
+    <p class="narr"><strong>Narration:</strong> The little ones freeze in a semicircle and the drum lowers until it goes silent. It is now daytime. The sixth-grade narrators step forward and tell how, long before the highways, in these prairies and rivers, lived a people in many villages who called themselves Inoka. They can read from their black folder. There is no need to memorize.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-4">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=205" target="_blank" rel="noopener"><img src="inoka-escena-04.jpg" alt="Act II · The longhouse. 1st and 2nd graders with baskets and plant stalks." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>4. Act II · The longhouse</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=205" target="_blank" rel="noopener">▶️ 3:25<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> 1st and 2nd graders with baskets and plant stalks.</p>
+    <p class="narr"><strong>Narration:</strong> Act two: the three sisters and the mat home. The first and second graders enter with baskets and plant stalks. In the background is the long house, long and low, like a tunnel, made with arched poles and covered in reed mats, with the door at one end. In the summer, several families lived together in a house like this. In the winter, they used smaller, round houses, the wigwams. It&#x27;s not a teepee, it&#x27;s worth explaining that to the children.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-5">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=236" target="_blank" rel="noopener"><img src="inoka-escena-05.jpg" alt="Act II · The Three Sisters. Corn, Bean and Squash (1st and 2nd)." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>5. Act II · The Three Sisters</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=236" target="_blank" rel="noopener">▶️ 3:56<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> Corn, Bean and Squash (1st and 2nd).</p>
+    <p class="narr"><strong>Narration:</strong> This is the heart of the act: the three sisters. The corn boy stands up, tall and firm with his stalk. The bean girl stands next to him and wraps the paper vine around the stalk, as if climbing toward the light. The squash girl crouches at their feet and spreads her large leaves over the ground. Each one says their line in that order. It&#x27;s an image that the children understand right away. Three plants that help each other grow.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-6">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=266" target="_blank" rel="noopener"><img src="inoka-escena-06.jpg" alt="Act II · The Farmer and the Weaver. The Farmer and the Weaver; the Three Sisters." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>6. Act II · The Farmer and the Weaver</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=266" target="_blank" rel="noopener">▶️ 4:26<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> The Farmer and the Weaver; the Three Sisters.</p>
+    <p class="narr"><strong>Narration:</strong> Among the Inoka, the women cultivated the gardens. The farmer approaches with her basket and reminds us that the land provides abundance through unity. Afterwards, the weaver, sitting in front of the house, lifts her half-woven mat. A single reed breaks, but braided all together they protect the families. The two ideas are the same, and it&#x27;s good for the children to notice that.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-7">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=291" target="_blank" rel="noopener"><img src="inoka-escena-07.jpg" alt="Act II · The song “Root to Root”. Everyone in Act II; the Weaver starts the song." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>7. Act II · The song “Root to Root”</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=291" target="_blank" rel="noopener">▶️ 4:51<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> Everyone in Act II; the Weaver starts the song.</p>
+    <p class="narr"><strong>Narration:</strong> Upon finishing, the weaver starts the song &quot;Root to Root&quot; and everyone sings the first and second chorus. Each verse is sung twice so that the little ones can repeat it. The children sway from side to side, holding hands or with the stalks held high. The complete song with its lyrics is online.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-8">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=310" target="_blank" rel="noopener"><img src="inoka-escena-08.jpg" alt="Set change. Technical crew, dressed in black; 1st and 2nd exit and 3rd and 4th enter." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>8. Set change</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=310" target="_blank" rel="noopener">▶️ 5:10<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> Technical crew, dressed in black; 1st and 2nd exit and 3rd and 4th enter.</p>
+    <p class="narr"><strong>Narration:</strong> Between the second and third act, there is a brief change. The technical crew, dressed in black, moves the longhouse to one side, because in the third act, the stage is the river. The first and second graders exit in silence, and the third and fourth graders enter with the fabrics. It needs to be rehearsed. It must last less than a minute.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-9">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=334" target="_blank" rel="noopener"><img src="inoka-escena-09.jpg" alt="Act III · The river. The river (3rd and 4th), narrator." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>9. Act III · The river</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=334" target="_blank" rel="noopener">▶️ 5:34<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> The river (3rd and 4th), narrator.</p>
+    <p class="narr"><strong>Narration:</strong> Act three: the river routes. Four third and fourth-grade students move the blue fabrics, one royal blue and the other turquoise, like the waters of the Illinois River. The rattles sound soft, like water. The narrator explains that the rivers were not borders, but paths that connected the villages of the confederation: Kaskaskia, Peoria, Tamaroa, Cahokia, and Michigamea.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-10">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=360" target="_blank" rel="noopener"><img src="inoka-escena-10.jpg" alt="Act III · The canoes. The Peoria Navigator and the canoe children; the river." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>10. Act III · The canoes</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=360" target="_blank" rel="noopener">▶️ 6:00<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> The Peoria Navigator and the canoe children; the river.</p>
+    <p class="narr"><strong>Narration:</strong> Two canoes enter from the back left. They are cardboard silhouettes painted like wood that the children wear around their waists with straps. They walk slowly, paddling in the air, as if they were floating behind the river. In the first one comes the Peoria navigator, who greets the neighboring village and brings bison meat and beaver pelts. The real canoes were carved from a single log.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-11">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=387" target="_blank" rel="noopener"><img src="inoka-escena-11.jpg" alt="Act III · The trade. The Peoria Navigator and the Kaskaskia Trader." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>11. Act III · The trade</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=387" target="_blank" rel="noopener">▶️ 6:27<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> The Peoria Navigator and the Kaskaskia Trader.</p>
+    <p class="narr"><strong>Narration:</strong> The canoe arrives at the Kaskaskia shore, on the front right. The merchant welcomes him and they exchange what they brought. He offers the felt pelts, she a clay bowl and river shells. Afterward, the narrator recalls that near these rivers, the mound city of Cahokia had flourished centuries earlier, which was already empty when the Inoka navigated through here.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-12">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=410" target="_blank" rel="noopener"><img src="inoka-escena-12.jpg" alt="Act III · The Messenger. The village Messenger; the river folds its fabrics." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>12. Act III · The Messenger</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=410" target="_blank" rel="noopener">▶️ 6:50<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> The village Messenger; the river folds its fabrics.</p>
+    <p class="narr"><strong>Narration:</strong> From the back right, the village messenger enters, third in line, with a firm step and his staff of braided reeds. He announces that the chiefs and the elders are calling for the seasonal assembly. With that news, the act ends. The rivers fold their fabrics and everyone prepares for the council.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-13">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=429" target="_blank" rel="noopener"><img src="inoka-escena-13.jpg" alt="Act IV · The council circle. The council (5th and 6th); behind them, 1st to 4th; on the sides, the youngest." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>13. Act IV · The council circle</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=429" target="_blank" rel="noopener">▶️ 7:09<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> The council (5th and 6th); behind them, 1st to 4th; on the sides, the youngest.</p>
+    <p class="narr"><strong>Narration:</strong> Act four: the assembly. The fifth and sixth-grade students form a council circle around a symbolic bonfire made of paper or orange fabric, never real fire. Behind them, those from first to fourth grade sit in a large semicircle, and on the sides at the front, the youngest ones. The entire school is the community that listens. The silence of this moment is important. It needs to be rehearsed.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-14">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=458" target="_blank" rel="noopener"><img src="inoka-escena-14.jpg" alt="Act IV · The leaders speak. The Keeper of Memory, the Kaskaskia Leader and the Peoria Leader." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>14. Act IV · The leaders speak</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=458" target="_blank" rel="noopener">▶️ 7:38<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> The Keeper of Memory, the Kaskaskia Leader and the Peoria Leader.</p>
+    <p class="narr"><strong>Narration:</strong> In the council, whoever speaks stands up and the others listen. When they finish, they sit down. First, the keeper of memory explains that there was no king. Each village had its chiefs and major decisions were made by consensus. Afterward, the Kaskaskia leader speaks about the true strength of a community, and the Peoria leader tells what it meant to offer the calumet. The calumet is mentioned, but it does not appear on stage. It is a sacred object.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-15">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=490" target="_blank" rel="noopener"><img src="inoka-escena-15.jpg" alt="Act IV · The French arrive. The narrator and the Keeper of Memory; the French are only mentioned." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>15. Act IV · The French arrive</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=490" target="_blank" rel="noopener">▶️ 8:10<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> The narrator and the Keeper of Memory; the French are only mentioned.</p>
+    <p class="narr"><strong>Narration:</strong> The narrator recounts that in 1673, Jacques Marquette and Louis Joliet arrived by the river, and that the name Illinois comes from a word similar to Illiniwe. The French do not appear on stage; they are only mentioned. Then, the keeper of memory stands up one last time and recalls that the name they called themselves was different: Inoka.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-16">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=514" target="_blank" rel="noopener"><img src="inoka-escena-16.jpg" alt="Act V · The whole cast. The whole cast, in rows, with the little ones in front; narrators." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>16. Act V · The whole cast</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=514" target="_blank" rel="noopener">▶️ 8:34<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> The whole cast, in rows, with the little ones in front; narrators.</p>
+    <p class="narr"><strong>Narration:</strong> Act five: the living legacy. The entire cast joins in little by little, in rows, with the little ones in front, and takes a step forward at the same time. The narrators recount that the Inoka had to leave Illinois, first for Missouri, then to Kansas, and in 1867, to what is now Oklahoma. And they carried on there. This act is spoken in the present tense. The story did not end.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-17">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=544" target="_blank" rel="noopener"><img src="inoka-escena-17.jpg" alt="Act V · Today&#x27;s students speak. Five students from different grades (1st, 3rd, 4th, 5th and 6th)." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>17. Act V · Today&#x27;s students speak</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=544" target="_blank" rel="noopener">▶️ 9:04<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> Five students from different grades (1st, 3rd, 4th, 5th and 6th).</p>
+    <p class="narr"><strong>Narration:</strong> Now the students of today speak. In this order, each one takes a step forward, says their line, and returns to their row. The fifth grader introduces the Peoria Tribe of Oklahoma. The third grader shares that the children are learning their language, Miami-Illinois, again. The first, fourth, and sixth graders say what they teach us. It&#x27;s nice that the five of them are from different grades. That way, it shows that the whole school carries the history.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-18">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=573" target="_blank" rel="noopener"><img src="inoka-escena-18.jpg" alt="Act V · Final chorus and “Legacy of the Prairie”. The whole cast." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>18. Act V · Final chorus and “Legacy of the Prairie”</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=573" target="_blank" rel="noopener">▶️ 9:33<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> The whole cast.</p>
+    <p class="narr"><strong>Narration:</strong> And then, all at once: We are the memory of the prairie, we are the breath of the great river, we are the present and the legacy of the Illinois people! It&#x27;s a good idea to rehearse this chorus separately, have them say it together, loud and clear, without shouting. The hand drums sound, and Legacy of the Prairie begins. The entire cast sings while holding hands, using simple steps — one step to one side and then the other — without imitating indigenous dances. The light turns golden. The full song and its lyrics are also available on Lumi.</p>
+   </div>
+  </li>
+  <li class="escena" id="escena-19">
+   <a href="https://youtu.be/mEsUkHF8EXw?t=614" target="_blank" rel="noopener"><img src="inoka-escena-19.jpg" alt="Curtain call. The whole cast, holding hands." width="960" height="540" loading="lazy"><span class="sr"> (YouTube; opens in a new tab)</span></a>
+   <div>
+    <h3>19. Curtain call</h3>
+    <p class="t"><a href="https://youtu.be/mEsUkHF8EXw?t=614" target="_blank" rel="noopener">▶️ 10:14<span class="sr"> (YouTube; opens in a new tab)</span></a></p>
+    <p><strong>On stage:</strong> The whole cast, holding hands.</p>
+    <p class="narr"><strong>Narration:</strong> When the song ends, the entire cast takes a bow while holding hands as the curtain closes. Good luck with your performance.</p>
+   </div>
+  </li>
+  </ol>
+  <p class="arriba"><a href="#contenido">↑ Back to top</a></p>
+ </section>
+</div></main>
+<footer class="pie"><div class="envoltura"><p>“Inoka: The Breath of the Prairie and the People of Illinois” · A play by José M. Fernández · Lumi · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" rel="license">CC BY-NC-SA 4.0</a></p></div></footer>
+<script>
+(function(){
+  var datos = [{"img": "inoka-escena-01.jpg", "alt": "Before the show. The audience; the curtain is closed.", "url": "https://youtu.be/mEsUkHF8EXw?t=94", "m": "1:34", "cont": "Scene 1 of 19", "tit": "Before the show", "quien": "On stage: The audience; the curtain is closed.", "ver": "▶️ Watch this scene in the video (1:34)"}, {"img": "inoka-escena-02.jpg", "alt": "Act I · Nature enters. Nature (Pre-K and kindergarten): wind, flowers, birds and bison; musicians (1st and 2nd); guides (5th).", "url": "https://youtu.be/mEsUkHF8EXw?t=132", "m": "2:12", "cont": "Scene 2 of 19", "tit": "Act I · Nature enters", "quien": "On stage: Nature (Pre-K and kindergarten): wind, flowers, birds and bison; musicians (1st and 2nd); guides (5th).", "ver": "▶️ Watch this scene in the video (2:12)"}, {"img": "inoka-escena-03.jpg", "alt": "Act I · The narrators speak. Narrators (6th); nature, frozen in a semicircle.", "url": "https://youtu.be/mEsUkHF8EXw?t=181", "m": "3:01", "cont": "Scene 3 of 19", "tit": "Act I · The narrators speak", "quien": "On stage: Narrators (6th); nature, frozen in a semicircle.", "ver": "▶️ Watch this scene in the video (3:01)"}, {"img": "inoka-escena-04.jpg", "alt": "Act II · The longhouse. 1st and 2nd graders with baskets and plant stalks.", "url": "https://youtu.be/mEsUkHF8EXw?t=205", "m": "3:25", "cont": "Scene 4 of 19", "tit": "Act II · The longhouse", "quien": "On stage: 1st and 2nd graders with baskets and plant stalks.", "ver": "▶️ Watch this scene in the video (3:25)"}, {"img": "inoka-escena-05.jpg", "alt": "Act II · The Three Sisters. Corn, Bean and Squash (1st and 2nd).", "url": "https://youtu.be/mEsUkHF8EXw?t=236", "m": "3:56", "cont": "Scene 5 of 19", "tit": "Act II · The Three Sisters", "quien": "On stage: Corn, Bean and Squash (1st and 2nd).", "ver": "▶️ Watch this scene in the video (3:56)"}, {"img": "inoka-escena-06.jpg", "alt": "Act II · The Farmer and the Weaver. The Farmer and the Weaver; the Three Sisters.", "url": "https://youtu.be/mEsUkHF8EXw?t=266", "m": "4:26", "cont": "Scene 6 of 19", "tit": "Act II · The Farmer and the Weaver", "quien": "On stage: The Farmer and the Weaver; the Three Sisters.", "ver": "▶️ Watch this scene in the video (4:26)"}, {"img": "inoka-escena-07.jpg", "alt": "Act II · The song “Root to Root”. Everyone in Act II; the Weaver starts the song.", "url": "https://youtu.be/mEsUkHF8EXw?t=291", "m": "4:51", "cont": "Scene 7 of 19", "tit": "Act II · The song “Root to Root”", "quien": "On stage: Everyone in Act II; the Weaver starts the song.", "ver": "▶️ Watch this scene in the video (4:51)"}, {"img": "inoka-escena-08.jpg", "alt": "Set change. Technical crew, dressed in black; 1st and 2nd exit and 3rd and 4th enter.", "url": "https://youtu.be/mEsUkHF8EXw?t=310", "m": "5:10", "cont": "Scene 8 of 19", "tit": "Set change", "quien": "On stage: Technical crew, dressed in black; 1st and 2nd exit and 3rd and 4th enter.", "ver": "▶️ Watch this scene in the video (5:10)"}, {"img": "inoka-escena-09.jpg", "alt": "Act III · The river. The river (3rd and 4th), narrator.", "url": "https://youtu.be/mEsUkHF8EXw?t=334", "m": "5:34", "cont": "Scene 9 of 19", "tit": "Act III · The river", "quien": "On stage: The river (3rd and 4th), narrator.", "ver": "▶️ Watch this scene in the video (5:34)"}, {"img": "inoka-escena-10.jpg", "alt": "Act III · The canoes. The Peoria Navigator and the canoe children; the river.", "url": "https://youtu.be/mEsUkHF8EXw?t=360", "m": "6:00", "cont": "Scene 10 of 19", "tit": "Act III · The canoes", "quien": "On stage: The Peoria Navigator and the canoe children; the river.", "ver": "▶️ Watch this scene in the video (6:00)"}, {"img": "inoka-escena-11.jpg", "alt": "Act III · The trade. The Peoria Navigator and the Kaskaskia Trader.", "url": "https://youtu.be/mEsUkHF8EXw?t=387", "m": "6:27", "cont": "Scene 11 of 19", "tit": "Act III · The trade", "quien": "On stage: The Peoria Navigator and the Kaskaskia Trader.", "ver": "▶️ Watch this scene in the video (6:27)"}, {"img": "inoka-escena-12.jpg", "alt": "Act III · The Messenger. The village Messenger; the river folds its fabrics.", "url": "https://youtu.be/mEsUkHF8EXw?t=410", "m": "6:50", "cont": "Scene 12 of 19", "tit": "Act III · The Messenger", "quien": "On stage: The village Messenger; the river folds its fabrics.", "ver": "▶️ Watch this scene in the video (6:50)"}, {"img": "inoka-escena-13.jpg", "alt": "Act IV · The council circle. The council (5th and 6th); behind them, 1st to 4th; on the sides, the youngest.", "url": "https://youtu.be/mEsUkHF8EXw?t=429", "m": "7:09", "cont": "Scene 13 of 19", "tit": "Act IV · The council circle", "quien": "On stage: The council (5th and 6th); behind them, 1st to 4th; on the sides, the youngest.", "ver": "▶️ Watch this scene in the video (7:09)"}, {"img": "inoka-escena-14.jpg", "alt": "Act IV · The leaders speak. The Keeper of Memory, the Kaskaskia Leader and the Peoria Leader.", "url": "https://youtu.be/mEsUkHF8EXw?t=458", "m": "7:38", "cont": "Scene 14 of 19", "tit": "Act IV · The leaders speak", "quien": "On stage: The Keeper of Memory, the Kaskaskia Leader and the Peoria Leader.", "ver": "▶️ Watch this scene in the video (7:38)"}, {"img": "inoka-escena-15.jpg", "alt": "Act IV · The French arrive. The narrator and the Keeper of Memory; the French are only mentioned.", "url": "https://youtu.be/mEsUkHF8EXw?t=490", "m": "8:10", "cont": "Scene 15 of 19", "tit": "Act IV · The French arrive", "quien": "On stage: The narrator and the Keeper of Memory; the French are only mentioned.", "ver": "▶️ Watch this scene in the video (8:10)"}, {"img": "inoka-escena-16.jpg", "alt": "Act V · The whole cast. The whole cast, in rows, with the little ones in front; narrators.", "url": "https://youtu.be/mEsUkHF8EXw?t=514", "m": "8:34", "cont": "Scene 16 of 19", "tit": "Act V · The whole cast", "quien": "On stage: The whole cast, in rows, with the little ones in front; narrators.", "ver": "▶️ Watch this scene in the video (8:34)"}, {"img": "inoka-escena-17.jpg", "alt": "Act V · Today's students speak. Five students from different grades (1st, 3rd, 4th, 5th and 6th).", "url": "https://youtu.be/mEsUkHF8EXw?t=544", "m": "9:04", "cont": "Scene 17 of 19", "tit": "Act V · Today's students speak", "quien": "On stage: Five students from different grades (1st, 3rd, 4th, 5th and 6th).", "ver": "▶️ Watch this scene in the video (9:04)"}, {"img": "inoka-escena-18.jpg", "alt": "Act V · Final chorus and “Legacy of the Prairie”. The whole cast.", "url": "https://youtu.be/mEsUkHF8EXw?t=573", "m": "9:33", "cont": "Scene 18 of 19", "tit": "Act V · Final chorus and “Legacy of the Prairie”", "quien": "On stage: The whole cast.", "ver": "▶️ Watch this scene in the video (9:33)"}, {"img": "inoka-escena-19.jpg", "alt": "Curtain call. The whole cast, holding hands.", "url": "https://youtu.be/mEsUkHF8EXw?t=614", "m": "10:14", "cont": "Scene 19 of 19", "tit": "Curtain call", "quien": "On stage: The whole cast, holding hands.", "ver": "▶️ Watch this scene in the video (10:14)"}], i = 0, raiz = document.getElementById("carrusel-caja");
+  if(!raiz) return;
+  var img = raiz.querySelector(".car-foto img"), enl = raiz.querySelector(".car-foto"), cont = raiz.querySelector(".car-cont"),
+      tit = raiz.querySelector(".car-info h3"), quien = raiz.querySelector(".car-quien"), ver = raiz.querySelector("a.ver"),
+      ant = raiz.querySelector("button.ant"), sig = raiz.querySelector("button.sig"), minis = raiz.querySelectorAll(".minis button"),
+      vivo = document.getElementById("car-vivo");
+  function mostrar(n, anunciar){
+    i = Math.max(0, Math.min(datos.length - 1, n)); var d = datos[i];
+    img.src = d.img; img.alt = d.alt; enl.href = d.url; ver.href = d.url;
+    cont.textContent = d.cont; tit.textContent = d.tit; quien.textContent = d.quien; ver.textContent = d.ver;
+    enl.querySelector(".play").textContent = "▶ " + d.m;
+    ant.disabled = i === 0; sig.disabled = i === datos.length - 1;
+    minis.forEach(function(b, k){ if(k === i) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current"); });
+    if(minis[i]) { var li = minis[i].parentNode, ul = li.parentNode; ul.scrollLeft = li.offsetLeft - ul.clientWidth / 2 + li.clientWidth / 2; }
+    if(anunciar && vivo) vivo.textContent = d.cont + ": " + d.tit;
+  }
+  ant.addEventListener("click", function(){ mostrar(i - 1, true); });
+  sig.addEventListener("click", function(){ mostrar(i + 1, true); });
+  minis.forEach(function(b, k){ b.addEventListener("click", function(){ mostrar(k, true); }); });
+  raiz.addEventListener("keydown", function(ev){
+    if(ev.target.tagName === "INPUT") return;
+    if(ev.key === "ArrowLeft"){ mostrar(i - 1, true); ev.preventDefault(); }
+    else if(ev.key === "ArrowRight"){ mostrar(i + 1, true); ev.preventDefault(); }
+  });
+  datos.forEach(function(d){ var p = new Image(); p.src = d.img; });
+  mostrar(0, false);
+})();
+</script>
+</body>
+</html>

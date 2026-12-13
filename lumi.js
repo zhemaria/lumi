@@ -434,6 +434,10 @@
     }
     /* Si se llegó con #ancla, ir a ella ya armada la página */
     if (cont && (pag === "grados" || pag === "materias")) { activarAcordeon(cont); abrirPorAncla(); }
+    else if (pag === "cuentos") {
+      ["lista-cuentos", "guia"].forEach(function (id) { var c = document.getElementById(id); if (c) activarAcordeon(c); });
+      abrirPorAncla();
+    }
     else if (location.hash) {
       var dest = document.getElementById(location.hash.slice(1));
       if (dest) dest.scrollIntoView();

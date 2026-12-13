@@ -243,3 +243,31 @@ details.acordeon[open] .acordeon-flecha::before{transform:translateY(3px) rotate
 .ver-video:hover{background:#fff;color:#194F5A}
 .ver-video:focus-visible{outline:4px solid #F8C85F;outline-offset:3px}
 .ver-video .icono{display:inline-grid;place-items:center;flex:0 0 1.6em;width:1.6em;height:1.6em;aspect-ratio:1;padding:0;line-height:1;border-radius:50%;background:#F8C85F;color:#194F5A;font-size:.85em}
+
+/* ---------- Cuentos en tarjetas (como «Por grado») ----------
+   Cada cuento es una tarjeta cerrada con la miniatura del libro en el círculo;
+   las tres secciones de guía también son tarjetas, con su Lumi. Una abierta a la vez. */
+.tarjetas{display:flex;flex-direction:column;gap:.9rem;margin:1rem 0}
+.guia-cuentos{margin-top:2.2rem}
+.lumi-anillo .foto{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block;transition:transform .25s}
+details.acordeon > summary:hover .lumi-anillo .foto{transform:scale(1.06)}
+.acordeon-texto h3{font-size:clamp(1.25rem,3.2vw,1.6rem);border:0;padding:0}
+.botones-cuento{display:flex;flex-wrap:wrap;gap:.7rem;margin:.6rem 0 0}
+.botones-cuento .ver-video{margin-top:0}
+.ver-video.secundario{background:#fff;color:#194F5A}
+.ver-video.secundario:hover{background:#194F5A;color:#fff}
+.tarjetas .acordeon-cuerpo > p{margin:.55rem 0 0}
+.tarjetas .acordeon-cuerpo .nivel{margin-top:.7rem}
+.tarjetas .acordeon-cuerpo .nota-obra{margin-top:.7rem}
+@media (min-width:600px){
+  .tarjetas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;align-items:start}
+  .tarjetas > details.acordeon[open]{grid-column:1 / -1}
+  .tarjetas > details.acordeon:not([open]) > summary{min-height:118px;gap:.8rem;padding:.6rem .8rem}
+  .tarjetas > details.acordeon:not([open]) .lumi-anillo{width:96px;height:96px}
+  .tarjetas > details.acordeon:not([open]) .acordeon-flecha{width:38px;height:38px}
+  .tarjetas > details.acordeon:not([open]) .acordeon-texto h2,
+  .tarjetas > details.acordeon:not([open]) .acordeon-texto h3{font-size:1.25rem}
+  .tarjetas > details.acordeon:not([open]) .acordeon-texto small{font-size:.92rem}
+}
+@media (min-width:960px){ .tarjetas{grid-template-columns:repeat(3,minmax(0,1fr))} }
+@media (prefers-reduced-motion:reduce){ .lumi-anillo .foto{transition:none} }

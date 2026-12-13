@@ -9,7 +9,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="lumi.css?v=17">
+<link rel="stylesheet" href="lumi.css?v=18">
 </head>
 <body data-pagina="cuentos">
 <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -48,91 +48,120 @@
  <section class="seccion" id="lista" aria-labelledby="t-lista">
   <h2 id="t-lista">Los cuentos</h2>
   <p>Son «Los cuentos de Cucu»: historias de verdad que un bisabuelo escribió para sus biznietos. Cada libro se abre en una pestaña nueva.</p>
-  <div class="obras">
-  <article class="serie obra cuento-lumi">
-   <a class="miniatura" href="https://zhemaria.github.io/cuentos-de-cucu/israel-y-su-hermanito/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://zhemaria.github.io/cuentos-de-cucu/israel-y-su-hermanito/images/portada.png" alt="" loading="lazy" width="848" height="1264"></a>
-   <h3><a href="https://zhemaria.github.io/cuentos-de-cucu/israel-y-su-hermanito/" target="_blank" rel="noopener">Israel y su hermanito<span class="sr"> (se abre en una pestaña nueva)</span></a></h3>
-   <p class="otro-titulo" lang="en">Israel and His Little Brother</p>
-   <p>Israel espera a su hermanito con ilusión… y descubre que también se pueden sentir celos, y cómo se pasan.</p>
-   <p class="tema">Temas: la familia, los celos, ser hermano mayor.</p>
-   <dl class="nivel">
-    <div><dt>👨‍👧 Para leer juntos</dt><dd>Kínder y 1.er grado</dd></div>
-    <div><dt>📖 Para leer solos</dt><dd>2.º y 3.er grado</dd></div>
-   </dl>
-   <p class="nota-obra">Párrafos más largos, unas 65 palabras por página.</p>
-     <a class="ver-video" href="https://youtu.be/6Br9oLXpppE" target="_blank" rel="noopener"><span aria-hidden="true">🎬</span> Ver el cuento animado<span class="sr"> (video en YouTube, se abre en una pestaña nueva)</span></a>
-  </article>
-  <article class="serie obra cuento-lumi">
-   <a class="miniatura" href="https://zhemaria.github.io/cuentos-de-cucu/tu-puedes-adrian/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://zhemaria.github.io/cuentos-de-cucu/tu-puedes-adrian/images/39.jpg" alt="" loading="lazy" width="848" height="1264"></a>
-   <h3><a href="https://zhemaria.github.io/cuentos-de-cucu/tu-puedes-adrian/" target="_blank" rel="noopener">¡Tú puedes, Adrián!<span class="sr"> (se abre en una pestaña nueva)</span></a></h3>
-   <p class="otro-titulo" lang="en">You Can Do It, Adrián!</p>
-   <p>Adrián empieza prekínder y su hermano mayor, Israel, le enseña que equivocarse es parte de aprender.</p>
-   <p class="tema">Temas: empezar la escuela, la confianza, los hermanos.</p>
-   <dl class="nivel">
-    <div><dt>👨‍👧 Para leer juntos</dt><dd>Prekínder y kínder</dd></div>
-    <div><dt>📖 Para leer solos</dt><dd>1.º y 2.º grado</dd></div>
-   </dl>
-   <p class="nota-obra">Frases cortas, unas 20 palabras por página.</p>
-  </article>
-  <article class="serie obra cuento-lumi">
-   <a class="miniatura" href="https://zhemaria.github.io/cuentos-de-cucu/genesis/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="https://zhemaria.github.io/cuentos-de-cucu/genesis/images/presentacion.jpg" alt="" style="object-position:center 90%" loading="lazy" width="848" height="1264"></a>
-   <h3><a href="https://zhemaria.github.io/cuentos-de-cucu/genesis/" target="_blank" rel="noopener">Génesis, la maestra de los juegos<span class="sr"> (se abre en una pestaña nueva)</span></a></h3>
-   <p class="otro-titulo" lang="en">Génesis, the Games Teacher</p>
-   <p>Cucu lleva a Israel y a Adrián a México, y Génesis les enseña los juegos de su pueblo: la matatena, la rueda, el trompo, la piñata…</p>
-   <p class="tema">Temas: la familia, las tradiciones mexicanas, aprender jugando.</p>
-   <dl class="nivel">
-    <div><dt>👨‍👧 Para leer juntos</dt><dd>Prekínder y kínder</dd></div>
-    <div><dt>📖 Para leer solos</dt><dd>1.º y 2.º grado</dd></div>
-   </dl>
-   <p class="nota-obra">Frases cortas, unas 25 palabras por página, y una página «¡A jugar!» en cada capítulo.</p>
-  </article>
+  <div class="tarjetas" id="lista-cuentos">
+  <details class="seccion acordeon" id="cuento-alejandro" name="cuentos" style="--anillo:var(--men)">
+   <summary><span class="lumi-anillo" aria-hidden="true"><img class="foto" src="cuento-alejandro.jpg" alt="" loading="lazy"></span><span class="acordeon-texto"><h3 id="t-cuento-alejandro">Alejandro, de Texas a Cantabria</h3><small>1.º a 3.er grado</small></span><span class="acordeon-flecha" aria-hidden="true"></span></summary>
+   <div class="acordeon-cuerpo">
+    <p class="otro-titulo" lang="en">Alejandro, from Texas to Cantabria</p>
+    <p>Cucu va a Houston a buscar a Alejandro y lo lleva de vacaciones a casa de sus abuelos en Cantabria, España: el tren de vía estrecha, Santillana del Mar, la cueva de Altamira, el poblado cántabro y la piscina con Hugo.</p>
+    <p class="tema">Temas: la familia, tener dos casas, la historia y la naturaleza de Cantabria.</p>
+    <dl class="nivel">
+     <div><dt>👨‍👧 Para leer juntos</dt><dd>1.er y 2.º grado</dd></div>
+     <div><dt>📖 Para leer solos</dt><dd>2.º y 3.er grado</dd></div>
+    </dl>
+    <p class="nota-obra">Párrafos más largos, unas 63 palabras por página, y una página de práctica en cada capítulo (matemáticas, ciencias e historia).</p>
+    <p class="botones-cuento"><a class="ver-video" href="https://zhemaria.github.io/cuentos-de-cucu/alejandro/" target="_blank" rel="noopener">📖 Abrir el libro<span class="sr"> (se abre en una pestaña nueva)</span></a> <a class="ver-video secundario" href="https://youtu.be/pgNV5uGruy0" target="_blank" rel="noopener">🎬 Ver el cuento animado<span class="sr"> (video en YouTube, se abre en una pestaña nueva)</span></a></p>
+    <p class="arriba"><a href="#cuento-alejandro" class="cerrar-acordeon">↑ Cerrar</a></p>
+   </div>
+  </details>
+  <details class="seccion acordeon" id="cuento-israel" name="cuentos" style="--anillo:var(--ama)">
+   <summary><span class="lumi-anillo" aria-hidden="true"><img class="foto" src="https://zhemaria.github.io/cuentos-de-cucu/israel-y-su-hermanito/images/portada.png" alt="" loading="lazy" style="object-position:center 20%"></span><span class="acordeon-texto"><h3 id="t-cuento-israel">Israel y su hermanito</h3><small>Kínder a 3.er grado</small></span><span class="acordeon-flecha" aria-hidden="true"></span></summary>
+   <div class="acordeon-cuerpo">
+    <p class="otro-titulo" lang="en">Israel and His Little Brother</p>
+    <p>Israel espera a su hermanito con ilusión… y descubre que también se pueden sentir celos, y cómo se pasan.</p>
+    <p class="tema">Temas: la familia, los celos, ser hermano mayor.</p>
+    <dl class="nivel">
+     <div><dt>👨‍👧 Para leer juntos</dt><dd>Kínder y 1.er grado</dd></div>
+     <div><dt>📖 Para leer solos</dt><dd>2.º y 3.er grado</dd></div>
+    </dl>
+    <p class="nota-obra">Párrafos más largos, unas 65 palabras por página.</p>
+    <p class="botones-cuento"><a class="ver-video" href="https://zhemaria.github.io/cuentos-de-cucu/israel-y-su-hermanito/" target="_blank" rel="noopener">📖 Abrir el libro<span class="sr"> (se abre en una pestaña nueva)</span></a> <a class="ver-video secundario" href="https://youtu.be/6Br9oLXpppE" target="_blank" rel="noopener">🎬 Ver el cuento animado<span class="sr"> (video en YouTube, se abre en una pestaña nueva)</span></a></p>
+    <p class="arriba"><a href="#cuento-israel" class="cerrar-acordeon">↑ Cerrar</a></p>
+   </div>
+  </details>
+  <details class="seccion acordeon" id="cuento-adrian" name="cuentos" style="--anillo:var(--cor)">
+   <summary><span class="lumi-anillo" aria-hidden="true"><img class="foto" src="https://zhemaria.github.io/cuentos-de-cucu/tu-puedes-adrian/images/39.jpg" alt="" loading="lazy" style="object-position:center 20%"></span><span class="acordeon-texto"><h3 id="t-cuento-adrian">¡Tú puedes, Adrián!</h3><small>Prekínder a 2.º grado</small></span><span class="acordeon-flecha" aria-hidden="true"></span></summary>
+   <div class="acordeon-cuerpo">
+    <p class="otro-titulo" lang="en">You Can Do It, Adrián!</p>
+    <p>Adrián empieza prekínder y su hermano mayor, Israel, le enseña que equivocarse es parte de aprender.</p>
+    <p class="tema">Temas: empezar la escuela, la confianza, los hermanos.</p>
+    <dl class="nivel">
+     <div><dt>👨‍👧 Para leer juntos</dt><dd>Prekínder y kínder</dd></div>
+     <div><dt>📖 Para leer solos</dt><dd>1.º y 2.º grado</dd></div>
+    </dl>
+    <p class="nota-obra">Frases cortas, unas 20 palabras por página.</p>
+    <p class="botones-cuento"><a class="ver-video" href="https://zhemaria.github.io/cuentos-de-cucu/tu-puedes-adrian/" target="_blank" rel="noopener">📖 Abrir el libro<span class="sr"> (se abre en una pestaña nueva)</span></a></p>
+    <p class="arriba"><a href="#cuento-adrian" class="cerrar-acordeon">↑ Cerrar</a></p>
+   </div>
+  </details>
+  <details class="seccion acordeon" id="cuento-genesis" name="cuentos" style="--anillo:var(--nov)">
+   <summary><span class="lumi-anillo" aria-hidden="true"><img class="foto" src="cuento-genesis.jpg" alt="" loading="lazy"></span><span class="acordeon-texto"><h3 id="t-cuento-genesis">Génesis, la maestra de los juegos</h3><small>Prekínder a 2.º grado</small></span><span class="acordeon-flecha" aria-hidden="true"></span></summary>
+   <div class="acordeon-cuerpo">
+    <p class="otro-titulo" lang="en">Génesis, the Games Teacher</p>
+    <p>Cucu lleva a Israel y a Adrián a México, y Génesis les enseña los juegos de su pueblo: la matatena, la rueda, el trompo, la piñata…</p>
+    <p class="tema">Temas: la familia, las tradiciones mexicanas, aprender jugando.</p>
+    <dl class="nivel">
+     <div><dt>👨‍👧 Para leer juntos</dt><dd>Prekínder y kínder</dd></div>
+     <div><dt>📖 Para leer solos</dt><dd>1.º y 2.º grado</dd></div>
+    </dl>
+    <p class="nota-obra">Frases cortas, unas 25 palabras por página, y una página «¡A jugar!» en cada capítulo.</p>
+    <p class="botones-cuento"><a class="ver-video" href="https://zhemaria.github.io/cuentos-de-cucu/genesis/" target="_blank" rel="noopener">📖 Abrir el libro<span class="sr"> (se abre en una pestaña nueva)</span></a></p>
+    <p class="arriba"><a href="#cuento-genesis" class="cerrar-acordeon">↑ Cerrar</a></p>
+   </div>
+  </details>
   </div>
   <p><a href="https://zhemaria.github.io/cuentos-de-cucu/" target="_blank" rel="noopener">Ver toda la biblioteca de Cucu<span class="sr"> (se abre en una pestaña nueva)</span></a></p>
   <p class="arriba"><a href="#contenido">↑ Volver arriba</a></p>
  </section>
 
- <section class="seccion" id="como" aria-labelledby="t-como">
-  <h2 id="t-como">Cómo usar cada cuento</h2>
-  <ul class="pasos">
-   <li><h3>🔊 Escúchalo</h3><p>Cada página se puede escuchar con la voz del narrador. Ideal para quien todavía no lee.</p></li>
-   <li><h3>🌎 Dos idiomas</h3><p>Un botón cambia todo el libro de español a inglés, y al revés.</p></li>
-   <li><h3>🔠 Letra grande</h3><p>El botón A+ agranda la letra para quien lo necesite.</p></li>
-   <li><h3>📑 Índice</h3><p>Lleva directo a cada capítulo, para leer un poco cada día.</p></li>
-   <li><h3>⌨️ Con teclado</h3><p>Las flechas pasan las páginas; funciona en computadora, tableta y teléfono.</p></li>
-  </ul>
-  <p class="arriba"><a href="#contenido">↑ Volver arriba</a></p>
- </section>
-
- <section class="seccion" id="niveles" aria-labelledby="t-niveles">
-  <h2 id="t-niveles">Para qué grado</h2>
-  <ul>
-   <li><strong>Para leer juntos</strong>: un adulto lee en voz alta (o se escucha la narración) y el niño sigue las imágenes y conversa.</li>
-   <li><strong>Para leer solos</strong>: el niño ya puede leerlo por su cuenta, con la narración como apoyo si se traba.</li>
-   <li>Son sugerencias, no reglas: cada niño tiene su ritmo, y un cuento «más fácil» también se disfruta a cualquier edad.</li>
-  </ul>
-  <p class="arriba"><a href="#contenido">↑ Volver arriba</a></p>
- </section>
-
- <section class="seccion" id="docentes" aria-labelledby="t-docentes">
-  <h2 id="t-docentes">Para familias y maestros</h2>
-  <div class="momentos">
-   <div><h3>Antes de leer</h3><ul>
-    <li>Miren juntos la portada y el título: ¿de qué creen que trata?</li>
-    <li>Pregunten si alguna vez vivieron algo parecido.</li>
-   </ul></div>
-   <div><h3>Mientras leen</h3><ul>
-    <li>Paren en una imagen y pidan que el niño cuente qué ve.</li>
-    <li>Pregunten: «¿Qué crees que pasará ahora?».</li>
-    <li>Dejen que el niño lea una frase o una palabra que ya conozca.</li>
-   </ul></div>
-   <div><h3>Después de leer</h3><ul>
-    <li>Pidan que cuente el cuento con sus palabras, o que dibuje su parte favorita.</li>
-    <li>Relean otro día: repetir un cuento da seguridad y fluidez.</li>
-    <li>Lean el mismo cuento en el otro idioma.</li>
-   </ul></div>
-  </div>
-  <p class="arriba"><a href="#contenido">↑ Volver arriba</a></p>
- </section>
+ <div class="tarjetas guia-cuentos" id="guia">
+  <details class="seccion acordeon" id="como" name="guia" style="--anillo:var(--ama)">
+   <summary><span class="lumi-anillo" aria-hidden="true"><span class="lumi-mini"><img src="lumi-materia-lectura.png" alt=""></span></span><span class="acordeon-texto"><h2 id="t-como">Cómo usar cada cuento</h2><small>Escuchar, dos idiomas, letra grande…</small></span><span class="acordeon-flecha" aria-hidden="true"></span></summary>
+   <div class="acordeon-cuerpo">
+    <ul class="pasos">
+     <li><h3>🔊 Escúchalo</h3><p>Cada página se puede escuchar con la voz del narrador. Ideal para quien todavía no lee.</p></li>
+     <li><h3>🌎 Dos idiomas</h3><p>Un botón cambia todo el libro de español a inglés, y al revés.</p></li>
+     <li><h3>🔠 Letra grande</h3><p>El botón A+ agranda la letra para quien lo necesite.</p></li>
+     <li><h3>📑 Índice</h3><p>Lleva directo a cada capítulo, para leer un poco cada día.</p></li>
+     <li><h3>⌨️ Con teclado</h3><p>Las flechas pasan las páginas; funciona en computadora, tableta y teléfono.</p></li>
+    </ul>
+    <p class="arriba"><a href="#como" class="cerrar-acordeon">↑ Cerrar</a></p>
+   </div>
+  </details>
+  <details class="seccion acordeon" id="niveles" name="guia" style="--anillo:var(--cor)">
+   <summary><span class="lumi-anillo" aria-hidden="true"><span class="lumi-mini"><img src="lumi-grado-2.png" alt=""></span></span><span class="acordeon-texto"><h2 id="t-niveles">Para qué grado</h2><small>Leer juntos o leer solos</small></span><span class="acordeon-flecha" aria-hidden="true"></span></summary>
+   <div class="acordeon-cuerpo">
+    <ul>
+     <li><strong>Para leer juntos</strong>: un adulto lee en voz alta (o se escucha la narración) y el niño sigue las imágenes y conversa.</li>
+     <li><strong>Para leer solos</strong>: el niño ya puede leerlo por su cuenta, con la narración como apoyo si se traba.</li>
+     <li>Son sugerencias, no reglas: cada niño tiene su ritmo, y un cuento «más fácil» también se disfruta a cualquier edad.</li>
+    </ul>
+    <p class="arriba"><a href="#niveles" class="cerrar-acordeon">↑ Cerrar</a></p>
+   </div>
+  </details>
+  <details class="seccion acordeon" id="docentes" name="guia" style="--anillo:var(--nov)">
+   <summary><span class="lumi-anillo" aria-hidden="true"><span class="lumi-mini"><img src="lumi-saluda.jpg" alt=""></span></span><span class="acordeon-texto"><h2 id="t-docentes">Para familias y maestros</h2><small>Antes, durante y después de leer</small></span><span class="acordeon-flecha" aria-hidden="true"></span></summary>
+   <div class="acordeon-cuerpo">
+    <div class="momentos">
+     <div><h3>Antes de leer</h3><ul>
+      <li>Miren juntos la portada y el título: ¿de qué creen que trata?</li>
+      <li>Pregunten si alguna vez vivieron algo parecido.</li>
+     </ul></div>
+     <div><h3>Mientras leen</h3><ul>
+      <li>Paren en una imagen y pidan que el niño cuente qué ve.</li>
+      <li>Pregunten: «¿Qué crees que pasará ahora?».</li>
+      <li>Dejen que el niño lea una frase o una palabra que ya conozca.</li>
+     </ul></div>
+     <div><h3>Después de leer</h3><ul>
+      <li>Pidan que cuente el cuento con sus palabras, o que dibuje su parte favorita.</li>
+      <li>Relean otro día: repetir un cuento da seguridad y fluidez.</li>
+      <li>Lean el mismo cuento en el otro idioma.</li>
+     </ul></div>
+    </div>
+    <p class="arriba"><a href="#docentes" class="cerrar-acordeon">↑ Cerrar</a></p>
+   </div>
+  </details>
+ </div>
 </div></main>
 <footer class="pie">
  <div class="envoltura">
@@ -142,6 +171,6 @@
  </div>
 </footer>
 <script src="catalogo.js?v=27"></script>
-<script src="lumi.js?v=20"></script>
+<script src="lumi.js?v=21"></script>
 </body>
 </html>
